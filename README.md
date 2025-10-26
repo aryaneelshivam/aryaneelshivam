@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 👋 This is me, Aryaneel!:
 I am currently working on building interesting solutions to boring problems.
 
 
